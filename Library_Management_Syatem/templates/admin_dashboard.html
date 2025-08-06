@@ -1,0 +1,7 @@
+
+<h2>Welcome, Admin {{ session['username'] }}</h2>
+<ul>
+  <li><a href="{{ url_for('add_book') }}">Add Book</a></li>
+  <li><a href="{{ url_for('view_books') }}">View Books</a></li>
+  <li><a href="{{ url_for('logout') }}">Logout</a></li>
+</ul>
